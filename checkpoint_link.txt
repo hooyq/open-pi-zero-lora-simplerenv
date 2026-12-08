@@ -1,0 +1,7 @@
+Final checkpoint（增量：LoRA r=32 + action expert，需配合 Base 使用）
+https://huggingface.co/yqhoo/open-pi-zero-bridge-lora-widowx
+文件：E1B_step2000.pt  SHA256 6566f5bd4bccef542d31f83079a18aaca0f18fa4628c80a5ff2e15f9740f4720  （1,365,947,044 字节）
+
+Base（依赖）：https://huggingface.co/allenzren/open-pi-zero
+文件：bridge_beta_step19296_2024-12-26_22-30_42.pt  SHA256 3bb2287f6a7592eae70fd219ad12befb6edd06c14dd20ae3e9bdac00b9bbd581
+加载方式：evaluate.py --delta_path E1B_step2000.pt（LoRA 不合并，见 scripts/ft_ckpt.py）

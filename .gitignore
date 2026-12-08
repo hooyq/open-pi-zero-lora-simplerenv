@@ -1,0 +1,6 @@
+token
+*.token
+.env
+__pycache__/
+*.pyc
+*.pt

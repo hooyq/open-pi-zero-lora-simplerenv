@@ -1,0 +1,22 @@
+{
+  "name": "E1A",
+  "scheme": "A",
+  "k": 5,
+  "c_weight": 0.2,
+  "no_binarize": false,
+  "freeze_vlm": false,
+  "lora_r": 32,
+  "steps": 2000,
+  "batch": 32,
+  "micro_batch": 8,
+  "lr": 1e-05,
+  "warmup": 100,
+  "save_every": 1000,
+  "val_every": 250,
+  "val_size": 256,
+  "log_every": 10,
+  "seed": 42,
+  "data_dir": "/root/autodl-tmp/vla/data/selfcollect_v1",
+  "out_root": "/root/autodl-tmp/vla/ft",
+  "ckpt_root": "/root/autodl-tmp/ckpt/ft"
+}

@@ -1,0 +1,20 @@
+{
+  "split": "dev",
+  "model_name": "base",
+  "checkpoint_path": "/root/autodl-tmp/ckpt/bridge_beta_step19296_2024-12-26_22-30_42.pt",
+  "delta_path": null,
+  "tasks": [
+    "widowx_spoon_on_towel",
+    "widowx_put_eggplant_in_basket"
+  ],
+  "model_seeds": [
+    0,
+    1,
+    2
+  ],
+  "env_seed": 0,
+  "ablation": "none",
+  "no_video": false,
+  "formal": false,
+  "start_time": "2026-12-08 11:40:40"
+}

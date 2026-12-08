@@ -1,0 +1,13 @@
+{
+  "checkpoint_path": "/root/autodl-tmp/ckpt/bridge_beta_step19296_2024-12-26_22-30_42.pt",
+  "tasks": [
+    "widowx_spoon_on_towel",
+    "widowx_put_eggplant_in_basket"
+  ],
+  "target_success": 15,
+  "max_attempts": 40,
+  "seed_start": 1000,
+  "env_seed": 0,
+  "out_dir": "/root/autodl-tmp/vla/data/selfcollect_v1",
+  "start_time": "2026-10-23 11:30:53"
+}
