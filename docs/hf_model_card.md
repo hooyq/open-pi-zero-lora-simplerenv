@@ -13,6 +13,7 @@ tags:
 
 This repo holds a **lightweight fine-tuning delta**, not a standalone model. It is the "Final" checkpoint of a
 machine-learning course project (type B: fine-tune a public VLA, then evaluate it closed-loop in SimplerEnv).
+Code, per-episode results and training logs: https://github.com/hooyq/open-pi-zero-lora-simplerenv
 
 ## What it depends on
 
@@ -37,7 +38,7 @@ and **keep LoRA unmerged**. Base weights are bf16; merging `W + B@A` back into b
 (we measured per-layer merge error 1.6e-3–4.3e-3, the same size as the update itself), so do not call the stock
 `LoRALinear.eval()` merge path.
 
-The project repository provides this as `ft_ckpt.load_with_delta` and:
+The project repository (https://github.com/hooyq/open-pi-zero-lora-simplerenv) provides this as `scripts/ft_ckpt.py: load_with_delta` and:
 
 ```bash
 python evaluate.py --split test --formal --model_name final --model_seeds 0 \
